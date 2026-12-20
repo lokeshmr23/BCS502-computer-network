@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>BCS502 Computer Networks — Free VTU Lectures, Expected Questions and Previous Papers (Scheme 2022)</title>
+<title>BCS515B Artificial Intelligence — Free VTU Lectures, Expected Questions and Previous Papers (Scheme 2022)</title>
 
 <!-- ============================================================
      SEO / SOCIAL  — EDIT: live URL after the first deploy
      ============================================================ -->
-<meta name="description" content="Free BCS502 Computer Networks study page for VTU Semester V, Scheme 2022: Module 1 lecture videos, January 2027 exam-preparation walkthroughs, 36 expected questions with answers, both recent SEE papers, the ten IPCC lab experiments and the textbook chapters for every module." />
+<meta name="description" content="Free BCS515B Artificial Intelligence study page for VTU Semester V, Scheme 2022: Module 1 lecture videos, January 2027 exam-preparation walkthroughs, 36 expected questions with answers, the June/July 2026 SEE paper and the textbook chapters for every module. A theory-only course — 40 hours, no lab." />
 <meta name="author" content="Dr. Lokesh M R" />
-<link rel="canonical" href="https://bcs502-computer-networks.onrender.com/" /><!-- EDIT: your live URL -->
+<link rel="canonical" href="https://bcs515b-artificial-intelligence.onrender.com/" /><!-- EDIT: your live URL -->
 <meta property="og:type" content="website" />
-<meta property="og:title" content="BCS502 Computer Networks — Free VTU Study Page" />
-<meta property="og:description" content="Module 1 lectures, a January 2027 walkthrough per module, 36 expected questions with answers, and both recent SEE papers. VTU Semester V, Scheme 2022." />
+<meta property="og:title" content="BCS515B Artificial Intelligence — Free VTU Study Page" />
+<meta property="og:description" content="Eight Module 1 lectures, a January 2027 walkthrough for every module, 36 expected questions with answers and the June/July 2026 SEE paper. VTU Semester V, Scheme 2022." />
 <meta property="og:image" content="./dr_lokesh_professor_new.png" />
-<meta property="og:url" content="https://bcs502-computer-networks.onrender.com/" /><!-- EDIT: your live URL -->
+<meta property="og:url" content="https://bcs515b-artificial-intelligence.onrender.com/" /><!-- EDIT: your live URL -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="BCS502 Computer Networks — Free VTU Study Page" />
+<meta name="twitter:title" content="BCS515B Artificial Intelligence — Free VTU Study Page" />
 <meta name="twitter:description" content="Module-wise study page for VTU Semester V (Scheme 2022): lectures, Jan 2027 walkthroughs, 36 expected questions with answers, previous papers." />
 <meta name="twitter:image" content="./dr_lokesh_professor_new.png" />
 <meta name="theme-color" content="#0b1c2c" />
@@ -31,9 +31,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Course",
-  "name": "Computer Networks (BCS502) — VTU Scheme 2022",
-  "description": "Free BCS502 Computer Networks study page for VTU Semester V, Scheme 2022: Module 1 lecture videos, January 2027 exam-preparation walkthroughs, 36 expected questions with answers, both recent SEE papers, the ten IPCC lab experiments and the textbook chapters for every module.",
-  "url": "https://bcs502-computer-networks.onrender.com/",
+  "name": "Artificial Intelligence (BCS515B) — VTU Scheme 2022",
+  "description": "Free BCS515B Artificial Intelligence study page for VTU Semester V, Scheme 2022: Module 1 lecture videos, January 2027 exam-preparation walkthroughs, 36 expected questions with answers, the June/July 2026 SEE paper and the textbook chapters for every module. A theory-only course — 40 hours, no lab.",
+  "url": "https://bcs515b-artificial-intelligence.onrender.com/",
   "provider": {
     "@type": "Person",
     "name": "Dr. Lokesh M R",
@@ -854,7 +854,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
   .nav-list{gap:0}
 }
 /* ============================================================
-   BCS502 additions — nothing above this line is course-specific
+   BCS515B additions — nothing above this line is course-specific
    ============================================================ */
 /* a module whose lecture series has not been recorded yet */
 .acc-soon{background:var(--surface-2);border:1px dashed var(--line);border-radius:14px;padding:1rem 1.1rem;margin:.15rem 0 0}
@@ -875,6 +875,8 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 .syl-card{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
   background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin-top:14px}
 .syl-card p{margin:0;font-size:.88rem;color:var(--muted)}
+.syl-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:520px){.syl-actions{width:100%}.syl-actions .btn{flex:1 1 auto;justify-content:center}}
 .syl-card strong{display:block;font-family:var(--serif);color:var(--ink);font-size:1rem;margin-bottom:.15rem}
 /* the NPTEL card labels are long — pin the grid column so the card can never
    stretch the page at narrow widths */
@@ -886,9 +888,30 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
   .tool-card .tool-body{min-width:0;flex-basis:auto}
   .tool-card .btn{white-space:normal;text-align:center;line-height:1.25;font-size:.78rem}
 }
-/* lab table: keep the experiment column readable on phones */
-.lab-table td:first-child{width:2.6rem;color:var(--muted);font-weight:800}
-.lab-table td:last-child{text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;font-weight:800}
+/* January 2027: five walkthroughs, one shared player surface */
+.j27-stack{position:relative}
+.player-frame[hidden]{display:none!important}
+.j27-playlist{display:grid;gap:6px;margin-top:12px}
+.j27-pl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;
+  width:100%;text-align:left;padding:.5rem .7rem;border-radius:12px;cursor:pointer;font:inherit;
+  border:1px solid var(--line);background:var(--surface);transition:border-color .15s,background .15s}
+.j27-pl:hover{border-color:var(--teal)}
+.j27-pl b{font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--teal-strong);min-width:1.9rem}
+.j27-pl span{font-size:.83rem;color:var(--ink);line-height:1.35;min-width:0;overflow-wrap:anywhere}
+.j27-pl em{font-style:normal;font-size:.67rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.j27-pl[aria-pressed="true"]{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 8%,var(--surface))}
+.j27-pl[aria-pressed="true"] em{color:var(--teal-strong)}
+.j27-pl[disabled]{cursor:default;opacity:.6}
+html[data-theme="dark"] .j27-pl{background:var(--surface-2)}
+html[data-theme="dark"] .j27-pl[aria-pressed="true"]{background:color-mix(in srgb,var(--teal) 16%,var(--surface-2))}
+/* the SEE 50-vs-100 discrepancy callout */
+.flag-box{display:flex;gap:12px;align-items:flex-start;background:rgba(196,138,26,.09);
+  border:1px solid rgba(196,138,26,.42);border-radius:14px;padding:.95rem 1.05rem;margin-top:14px}
+.flag-box svg{width:19px;height:19px;flex:0 0 auto;color:#a9741a;margin-top:2px}
+.flag-box p{margin:0;font-size:.87rem;color:var(--ink);line-height:1.62}
+.flag-box strong{color:#8a5c00}
+html[data-theme="dark"] .flag-box{background:rgba(226,168,58,.10);border-color:rgba(226,168,58,.40)}
+html[data-theme="dark"] .flag-box svg,html[data-theme="dark"] .flag-box strong{color:#e6b45a}
 </style>
 </head>
 <body>
@@ -904,7 +927,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 15v2"/></svg>
         </span>
         <span class="brand-text">
-          <span class="brand-name"><span class="bn-long">BCS502 · Computer Networks</span><span class="bn-short">BCS502</span></span>
+          <span class="brand-name"><span class="bn-long">BCS515B · Artificial Intelligence</span><span class="bn-short">BCS515B</span></span>
           <span class="brand-sub">Free lectures · Expected questions · Papers</span>
         </span>
       </a>
@@ -912,12 +935,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         <li><a href="#series">Lectures</a></li>
         <li><a href="#jan2027">Jan 2027</a></li>
         <li><a href="#papers">Papers</a></li>
-        <li><a href="#lab">Lab</a></li>
         <li><a href="#outcomes">COs</a></li>
         <li><a href="#plan">Plan</a></li>
         <li><a href="#routine">Exam</a></li>
         <li><a href="#instructor">Teacher</a></li>
-        <li><a href="#resources">Resources</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
       <div class="nav-actions">
@@ -939,13 +960,11 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       <ul>
         <li><a href="#series">Video Lectures (Module 1 live)</a></li>
         <li><a href="#jan2027">January 2027 — expected questions &amp; walkthroughs</a></li>
-        <li><a href="#papers">Previous SEE papers (2026 &amp; 2025)</a></li>
-        <li><a href="#lab">Lab — the ten IPCC experiments</a></li>
+        <li><a href="#papers">Previous SEE paper (2026)</a></li>
         <li><a href="#outcomes">Course Outcomes &amp; NPTEL</a></li>
         <li><a href="#plan">Study Time Planner</a></li>
         <li><a href="#routine">Exam Preparation Guide</a></li>
         <li><a href="#instructor">Teacher</a></li>
-        <li><a href="#resources">Resources &amp; Community</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </div>
@@ -958,14 +977,14 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="hero-grid">
       <div>
         <span class="hero-eyebrow"><span class="live" aria-hidden="true"></span>Free series · VTU Scheme 2022</span>
-        <h1 id="hero-title">Computer <span class="hl">Networks</span></h1>
-        <p class="hero-sub"><strong>BCS502, Semester&nbsp;V</strong> — the TCP/IP stack, layer by layer: Module&nbsp;1 published lecture by lecture, a January&nbsp;2027 exam-preparation walkthrough for four of the five modules, the full 36-question expected set with written answers, both recent SEE papers and the ten lab experiments. Mapped to the syllabus' own <strong>CO1–CO4</strong>, numbered as the syllabus lists them.</p>
+        <h1 id="hero-title">Artificial <span class="hl">Intelligence</span></h1>
+        <p class="hero-sub"><strong>BCS515B, Semester&nbsp;V</strong> — agents, search, logic and planning: Module&nbsp;1 published lecture by lecture (<strong>eight</strong> lectures), a January&nbsp;2027 exam-preparation walkthrough for <strong>every</strong> module, the full 36-question expected set with written answers, the June/July&nbsp;2026 SEE paper and the textbook chapters for every module. Mapped to the syllabus' own <strong>CO1–CO5</strong>, in the order it prints them.</p>
 
         <ul class="badges hero-facts">
           <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 6 12 6-12"/></svg>5 modules</span></li>
-          <li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>3 lectures live</span></li>
+          <li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>8 lectures live</span></li>
           <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg>36 expected questions</span></li>
-          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>40 theory hours + lab</span></li>
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>40 theory hours · no lab</span></li>
         </ul>
 
         <div class="btn-row">
@@ -984,7 +1003,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         </div>
         <p class="hero-cta-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-          No registration, no payment. Lectures are free on YouTube; the expected-questions PDF, the syllabus, the textbook and both papers open straight from Google Drive.
+          No registration, no payment. Lectures are free on YouTube; the expected-questions PDF, the syllabus, the textbook and the previous paper open straight from Google Drive.
         </p>
       </div>
 
@@ -993,29 +1012,29 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
            EDIT: data-video-id below to feature another video.
            ============================================================ -->
       <div class="hero-player">
-        <div class="player-frame" id="heroPlayer" data-video-id="PCZHhUs2jZs">
+        <div class="player-frame" id="heroPlayer" data-video-id="a8jNHiQgjVI">
           <button class="player-facade" id="heroFacade" type="button" aria-label="Play the first lecture">
             <span>
               <span class="play-big" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg>
               </span>
               <span class="pf-title">Start with M1-L1</span>
-              <span class="pf-sub">Data Communications and Network Types</span>
+              <span class="pf-sub">What is AI?</span>
             </span>
           </button>
         </div>
         <div class="player-caption">
-          <span>Featured: <strong>M1-L1 · Data Communications and Network Types</strong></span>
-          <a href="https://youtu.be/PCZHhUs2jZs" target="_blank" rel="noopener noreferrer" style="color:#7fe6dc;font-weight:700">Watch on YouTube &rarr;</a>
+          <span>Featured: <strong>M1-L1 · What is AI?</strong></span>
+          <a href="https://youtu.be/a8jNHiQgjVI" target="_blank" rel="noopener noreferrer" style="color:#7fe6dc;font-weight:700">Watch on YouTube &rarr;</a>
         </div>
         <nav class="hero-chips" aria-label="Jump to a module">
-          <a href="#series" data-open-module="1"><b>M1</b> Intro &amp; layers</a>
-          <a href="#series" data-open-module="2"><b>M2</b> Data link &amp; MAC</a>
-          <a href="#series" data-open-module="3"><b>M3</b> Network layer</a>
-          <a href="#series" data-open-module="4"><b>M4</b> Transport layer</a>
-          <a href="#series" data-open-module="5"><b>M5</b> Application layer</a>
+          <a href="#series" data-open-module="1"><b>M1</b> AI &amp; agents</a>
+          <a href="#series" data-open-module="2"><b>M2</b> Uninformed search</a>
+          <a href="#series" data-open-module="3"><b>M3</b> Informed search &amp; logic</a>
+          <a href="#series" data-open-module="4"><b>M4</b> First-order logic</a>
+          <a href="#series" data-open-module="5"><b>M5</b> Resolution &amp; planning</a>
           <a href="#jan2027"><b>NEW</b> Jan 2027 Q&amp;A</a>
-          <a href="#lab"><b>LAB</b> 10 experiments</a>
+          <a href="#papers"><b>QP</b> June 2026</a>
         </nav>
       </div>
     </div>
@@ -1029,7 +1048,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="section-head">
       <span class="kicker">Why students use it</span>
       <h2 id="why-title">Built around the syllabus, not around a textbook shelf</h2>
-      <p>Every section here maps onto a line of the VTU BCS502 syllabus — the same five modules, the same 40 theory hours and 8–10 lab slots, the same IPCC assessment pattern.</p>
+      <p>Every section here maps onto a line of the VTU BCS515B syllabus — the same five modules, the same 40 hours, the same SEE pattern.</p>
     </div>
 
     <div class="grid grid-3">
@@ -1038,21 +1057,21 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6v14H4zM14 6h6v14h-6z"/><path d="M4 6V4h6v2M14 6V4h6v2"/></svg>
         </span>
         <h3>Module 1, lecture by lecture</h3>
-        <p>Three lectures cover data communication and network types, switching and the internet, and protocol layering — in the order the syllabus prints them. Modules 2–5 join as they are recorded.</p>
+        <p>Eight lectures cover what AI is, the state of the art, agents and environments, rationality, PEAS, the properties of task environments and the structure of agents — in the order the syllabus prints them. Modules 2–5 join as they are recorded.</p>
       </div>
       <div class="value-card">
         <span class="vc-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8.5l10 5.5 10-5.5z"/><path d="M6 11.2V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.8"/></svg>
         </span>
-        <h3>A walkthrough per module</h3>
-        <p>Modules&nbsp;1–4 already have a January&nbsp;2027 exam-preparation video; Module&nbsp;5 is covered by the practice set and joins the video list when it is recorded.</p>
+        <h3>A walkthrough for every module</h3>
+        <p>All five modules already have a January&nbsp;2027 exam-preparation video — agents and PEAS, BFS/DFS and the eight queens, greedy search and the Wumpus world, first-order logic, resolution and planning.</p>
       </div>
       <div class="value-card">
         <span class="vc-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg>
         </span>
         <h3>36 questions, written answers</h3>
-        <p>The expected set is module-wise — Q1–Q7 in Module&nbsp;1 through Q31–Q36 in Module&nbsp;5 — and both recent SEE papers are one click away for timed practice.</p>
+        <p>The expected set is module-wise — Q1–Q7 in Module&nbsp;1 through Q30–Q36 in Module&nbsp;5 — and the June/July&nbsp;2026 paper is one click away for timed practice.</p>
       </div>
     </div>
   </div>
@@ -1070,21 +1089,21 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 
     <div class="course-card">
       <dl class="course-facts">
-        <div class="fact"><dt>Course</dt><dd>Computer Networks</dd></div>
-        <div class="fact"><dt>Course code</dt><dd>BCS502</dd></div>
+        <div class="fact"><dt>Course</dt><dd>Artificial Intelligence</dd></div>
+        <div class="fact"><dt>Course code</dt><dd>BCS515B</dd></div>
         <div class="fact"><dt>Semester</dt><dd>V · Scheme 2022</dd></div>
         <div class="fact"><dt>Credits</dt><dd>04</dd></div>
       </dl>
 
       <!-- Featured player #2 (same lazy pattern). EDIT: data-video-id -->
       <div class="player-lg">
-        <div class="player-frame" id="seriesPlayer" data-video-id="PCZHhUs2jZs">
+        <div class="player-frame" id="seriesPlayer" data-video-id="a8jNHiQgjVI">
           <button class="player-facade" id="seriesFacade" type="button" aria-label="Play the featured lecture">
             <span>
               <span class="play-big" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg>
               </span>
-              <span class="pf-title">M1-L1 · Data Communications and Network Types</span>
+              <span class="pf-title">M1-L1 · What is AI?</span>
               <span class="pf-sub">Click to play · loads only when you need it</span>
             </span>
           </button>
@@ -1096,10 +1115,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       <div class="search-wrap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
         <label class="skip" for="lecSearch">Search lectures by topic</label>
-        <input type="search" id="lecSearch" placeholder="Search a topic — layering, CRC, IPv6, TCP…" autocomplete="off" />
+        <input type="search" id="lecSearch" placeholder="Search a topic — PEAS, rationality, BFS, Wumpus…" autocomplete="off" />
       </div>
       <div class="overall-progress">
-        <div class="op-row"><span>Your progress</span><span id="overallText">0 / 3 watched</span></div>
+        <div class="op-row"><span>Your progress</span><span id="overallText">0 / 8 watched</span></div>
         <div class="bar" role="progressbar" aria-labelledby="overallText" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallBarWrap"><i id="overallBar"></i></div>
       </div>
       <button class="btn btn-ghost btn-sm" type="button" id="expandAll">Expand all modules</button>
@@ -1110,7 +1129,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 
     <div class="note-inline">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>Module&nbsp;1 carries 3 published lectures. Modules&nbsp;2–4 currently open with their <a href="#jan2027">January&nbsp;2027 walkthrough</a>, and Module&nbsp;5 with the practice set — the lecture lists fill in as the videos are recorded. Watched progress is kept in this browser tab only and resets when you reload.</span>
+      <span>Module&nbsp;1 carries 8 published lectures. Modules&nbsp;2–5 currently open with their <a href="#jan2027">January&nbsp;2027 walkthrough</a> — the lecture lists fill in as the videos are recorded. Watched progress is kept in this browser tab only and resets when you reload.</span>
     </div>
 
     <div class="panel" style="margin-top:18px">
@@ -1120,115 +1139,160 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       </div>
       <table class="fact-table">
         <tbody>
-          <tr><th scope="row">Course</th><td>Computer Networks (BCS502)</td></tr>
+          <tr><th scope="row">Course</th><td>Artificial Intelligence (BCS515B)</td></tr>
           <tr><th scope="row">Semester / scheme</th><td>Semester V · Scheme 2022</td></tr>
-          <tr><th scope="row">Credits</th><td>04</td></tr>
-          <tr><th scope="row">Teaching hours (L:T:P:S)</th><td>3:0:2:0</td></tr>
-          <tr><th scope="row">Total pedagogy hours</th><td>40 hours of theory + 8–10 lab slots (2 hours practical per week)</td></tr>
-          <tr><th scope="row">Per-module hours</th><td>not printed in the syllabus — the planner uses an equal 8-hour split of the 40 theory hours</td></tr>
-          <tr><th scope="row">CIE</th><td>50 marks (IPCC: 25 theory + 25 practical)</td></tr>
-          <tr><th scope="row">Examination nature</th><td>Theory / practical (IPCC)</td></tr>
-          <tr><th scope="row">SEE</th><td>50 marks · 3 hours · theory (practical has CIE only)</td></tr>
+          <tr><th scope="row">Credits</th><td>03</td></tr>
+          <tr><th scope="row">Teaching hours (L:T:P:S)</th><td>3:0:0:0</td></tr>
+          <tr><th scope="row">Total pedagogy hours</th><td>40 hours of theory — no practical component (3:0:0:0)</td></tr>
+          <tr><th scope="row">Per-module hours</th><td>not printed in the syllabus — the planner uses an equal 8-hour split of the 40 hours</td></tr>
+          <tr><th scope="row">CIE</th><td>50 marks (25 internal assessment test + 25 assignment)</td></tr>
+          <tr><th scope="row">Examination nature</th><td>Theory (SEE)</td></tr>
+          <tr><th scope="row">SEE</th><td>50 marks · 3 hours · theory</td></tr>
           <tr><th scope="row">Total marks</th><td>100 marks</td></tr>
-          <tr><th scope="row">Textbooks</th><td>Behrouz A. Forouzan, Data Communications and Networking, 5th Edition, Tata McGraw-Hill, 2013</td></tr>
-          <tr><th scope="row">Reference books</th><td>Larry L. Peterson &amp; Bruce S. Davie — Computer Networks: A Systems Approach, 4th Edition, Elsevier, 2019 · Nader F. Mir — Computer and Communication Networks, 2nd Edition, Pearson Education, 2015 · William Stallings — Data and Computer Communication, 10th Edition, Pearson Education, 2014</td></tr>
+          <tr><th scope="row">Textbooks</th><td>Stuart J. Russell and Peter Norvig, Artificial Intelligence, 3rd Edition, Pearson, 2015</td></tr>
+          <tr><th scope="row">Reference books</th><td>Elaine Rich &amp; Kevin Knight — Artificial Intelligence, 3rd Edition, Tata McGraw-Hill, 2013 · George F. Luger — Artificial Intelligence: Structures and Strategies for Complex Problem Solving, 5th Edition, Pearson Education, 2011 · Nils J. Nilsson — Principles of Artificial Intelligence, Elsevier, 1980 · Saroj Kaushik — Artificial Intelligence, Cengage Learning, 2014</td></tr>
         </tbody>
       </table>
       <div class="syl-card">
         <div>
-          <strong>VTU BCS502 syllabus (Annexure-III)</strong>
-          <p>The official course document — module-wise topics, textbook chapters, COs, the ten experiments, assessment and the suggested e-resources.</p>
+          <strong>VTU BCS515B syllabus (Annexure-II)</strong>
+          <p>The official course document — module-wise topics, textbook chapters, COs, assessment and the three suggested e-resources.</p>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/13UzAn_w8Nm5Zh_9A9Nz0XQ2dSQEif2BR/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg>
-          Open the syllabus (PDF)
-        </a>
+        <span class="syl-actions">
+          <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/1TJDowQFPHpPy8Z7H0EhUwyLkXvqvu0mB/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg>
+            Syllabus (PDF)
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://drive.google.com/file/d/1GhlFaRjxld8CfdOujrkqHnjFLxJCVwND/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/></svg>
+            Textbook — Russell &amp; Norvig 3e (PDF)
+          </a>
+        </span>
       </div>
     </div>
   </div>
 </section>
 <!-- ============================================================
      JANUARY 2027 SEE — practice PDF (Google Drive) + module walkthroughs.
-     Data: JAN2027 in bcs502_data.py
+     Data: JAN2027 in bcs515b_data.py
      ============================================================ -->
 <section id="jan2027" aria-labelledby="jan2027-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">New &middot; January 2027 SEE</span>
       <h2 id="jan2027-title">Most expected questions, with answers</h2>
-      <p>A module-wise practice set written for the January&nbsp;2027 SEE &mdash; <strong>36 questions with written answers</strong> across all five modules &mdash; plus an exam-preparation video walkthrough for each module that has one. It is independent practice material built from the June/July&nbsp;2025 and June/July&nbsp;2026 papers: not an official paper, and not a guarantee of predicted questions.</p>
+      <p>A module-wise practice set written for the January&nbsp;2027 SEE &mdash; <strong>36 questions with written answers</strong> across all five modules &mdash; plus an exam-preparation video walkthrough for <strong>every</strong> module. It is independent practice material built from the June/July&nbsp;2026 paper: not an official paper, and not a guarantee of predicted questions.</p>
     </div>
 
     <div class="j27-grid">
       <div class="panel j27-qset">
-        <span class="chip co">Q1&ndash;Q36 &middot; CO1&ndash;CO4</span>
+        <span class="chip co">Q1&ndash;Q36 &middot; CO1&ndash;CO5</span>
         <h3>Most Expected Questions with Answers</h3>
         <p class="small">One PDF, split by module, with a written answer under every question. Marks, Bloom level and CO tags in it are suggested practice metadata &mdash; the exam uses the actual paper's markings.</p>
-        <dl class="j27-breakdown"><div><dt>Module 1</dt><dd>Q1–Q7</dd></div><div><dt>Module 2</dt><dd>Q8–Q16</dd></div><div><dt>Module 3</dt><dd>Q17–Q24</dd></div><div><dt>Module 4</dt><dd>Q25–Q30</dd></div><div><dt>Module 5</dt><dd>Q31–Q36</dd></div></dl>
-        <a class="btn btn-primary" href="https://drive.google.com/file/d/1lnGknZTb-xhQlx1KCpfoo4Y3PM7QdKhV/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+        <dl class="j27-breakdown"><div><dt>Module 1</dt><dd>Q1–Q7</dd></div><div><dt>Module 2</dt><dd>Q8–Q14</dd></div><div><dt>Module 3</dt><dd>Q15–Q22</dd></div><div><dt>Module 4</dt><dd>Q23–Q29</dd></div><div><dt>Module 5</dt><dd>Q30–Q36</dd></div></dl>
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1RT-wjwwf4meBRbkBZvW3XqgovOErirYZ/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg>
           Open the question set (PDF)
         </a>
       </div>
 
       <div class="panel j27-video">
-        <span class="chip co">Video walkthrough</span>
-        <h3>Module 1 &middot; Data Communication, Network Layers &amp; Switching</h3>
-        <div class="player-lg">
-          <div class="player-frame" id="janPlayerM1" data-video-id="34P61DbGQvI">
-            <button class="player-facade" type="button" aria-label="Play the Module 1 exam preparation video">
+        <span class="chip co">Video walkthroughs &middot; all five modules</span>
+        <h3 id="j27Now">January 2027 exam preparation</h3>
+        <div class="player-lg j27-stack">
+          <div class="player-frame" id="janPlayerM1" data-video-id="wfSf_73pGdg" data-mod="M1" data-title="Intelligent Agents &amp; PEAS">
+            <button class="player-facade" type="button" aria-label="Play the M1 exam preparation video">
               <span>
-                <span class="play-big" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg>
-                </span>
-                <span class="pf-title">Module 1 &middot; Data Communication, Network Layers &amp; Switching</span>
+                <span class="play-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+                <span class="pf-title">M1 &middot; Intelligent Agents &amp; PEAS</span>
+                <span class="pf-sub">Click to play &middot; loads only when you need it</span>
+              </span>
+            </button>
+          </div>
+          <div class="player-frame" id="janPlayerM2" data-video-id="wWDtVmmnjMs" data-mod="M2" data-title="BFS, DFS &amp; the Eight Queens" hidden>
+            <button class="player-facade" type="button" aria-label="Play the M2 exam preparation video">
+              <span>
+                <span class="play-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+                <span class="pf-title">M2 &middot; BFS, DFS &amp; the Eight Queens</span>
+                <span class="pf-sub">Click to play &middot; loads only when you need it</span>
+              </span>
+            </button>
+          </div>
+          <div class="player-frame" id="janPlayerM3" data-video-id="xpZxlA-cW_Q" data-mod="M3" data-title="Greedy Search, A* &amp; the Wumpus World" hidden>
+            <button class="player-facade" type="button" aria-label="Play the M3 exam preparation video">
+              <span>
+                <span class="play-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+                <span class="pf-title">M3 &middot; Greedy Search, A* &amp; the Wumpus World</span>
+                <span class="pf-sub">Click to play &middot; loads only when you need it</span>
+              </span>
+            </button>
+          </div>
+          <div class="player-frame" id="janPlayerM4" data-video-id="iamDGxA3WLg" data-mod="M4" data-title="First-Order Logic, Quantifiers &amp; Unification" hidden>
+            <button class="player-facade" type="button" aria-label="Play the M4 exam preparation video">
+              <span>
+                <span class="play-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+                <span class="pf-title">M4 &middot; First-Order Logic, Quantifiers &amp; Unification</span>
+                <span class="pf-sub">Click to play &middot; loads only when you need it</span>
+              </span>
+            </button>
+          </div>
+          <div class="player-frame" id="janPlayerM5" data-video-id="GF601ol7yhs" data-mod="M5" data-title="Backward Chaining, Resolution &amp; Planning" hidden>
+            <button class="player-facade" type="button" aria-label="Play the M5 exam preparation video">
+              <span>
+                <span class="play-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+                <span class="pf-title">M5 &middot; Backward Chaining, Resolution &amp; Planning</span>
                 <span class="pf-sub">Click to play &middot; loads only when you need it</span>
               </span>
             </button>
           </div>
         </div>
         <p class="j27-vcap">
-          <span>January 2027 exam preparation &middot; Module 1</span>
-          <a href="https://youtu.be/34P61DbGQvI" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+          <span id="j27Cap">Exam preparation &middot; Module 1 walkthrough</span>
+          <a id="j27Yt" href="https://youtu.be/wfSf_73pGdg" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
         </p>
+        <div class="j27-playlist" id="j27Playlist" role="group" aria-label="Pick a module walkthrough">
+        <button class="j27-pl" type="button" data-mod="M1" data-video-id="wfSf_73pGdg" data-title="Intelligent Agents &amp; PEAS" aria-pressed="true"><b>M1</b><span>Intelligent Agents &amp; PEAS</span><em>Playing</em></button>
+        <button class="j27-pl" type="button" data-mod="M2" data-video-id="wWDtVmmnjMs" data-title="BFS, DFS &amp; the Eight Queens" aria-pressed="false"><b>M2</b><span>BFS, DFS &amp; the Eight Queens</span><em>Play</em></button>
+        <button class="j27-pl" type="button" data-mod="M3" data-video-id="xpZxlA-cW_Q" data-title="Greedy Search, A* &amp; the Wumpus World" aria-pressed="false"><b>M3</b><span>Greedy Search, A* &amp; the Wumpus World</span><em>Play</em></button>
+        <button class="j27-pl" type="button" data-mod="M4" data-video-id="iamDGxA3WLg" data-title="First-Order Logic, Quantifiers &amp; Unification" aria-pressed="false"><b>M4</b><span>First-Order Logic, Quantifiers &amp; Unification</span><em>Play</em></button>
+        <button class="j27-pl" type="button" data-mod="M5" data-video-id="GF601ol7yhs" data-title="Backward Chaining, Resolution &amp; Planning" aria-pressed="false"><b>M5</b><span>Backward Chaining, Resolution &amp; Planning</span><em>Play</em></button>
+        </div>
       </div>
     </div>
 
-    <div class="j27-slots"><a class="j27-slot is-live" href="https://youtu.be/34P61DbGQvI" target="_blank" rel="noopener noreferrer"><b>M1</b><span>Data Communication, Network Layers &amp; Switching</span><em>Watch on YouTube &rarr;</em></a><a class="j27-slot is-live" href="https://youtu.be/sGqL_pV-iKc" target="_blank" rel="noopener noreferrer"><b>M2</b><span>Error Detection, Data Link &amp; MAC</span><em>Watch on YouTube &rarr;</em></a><a class="j27-slot is-live" href="https://youtu.be/AY61Zkb_MGw" target="_blank" rel="noopener noreferrer"><b>M3</b><span>Network Layer, IP Addressing &amp; Routing</span><em>Watch on YouTube &rarr;</em></a><a class="j27-slot is-live" href="https://youtu.be/XHanbWJRK70" target="_blank" rel="noopener noreferrer"><b>M4</b><span>Transport Layer, TCP &amp; UDP</span><em>Watch on YouTube &rarr;</em></a><div class="j27-slot is-soon"><b>M5</b><span>Application Layer</span><em>Coming soon</em></div></div>
-
     <div class="note-inline">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>Attempt each question with the book closed before reading its answer. Modules 1, 2, 3 and 4 are live and Module 5 follows as it is recorded. The two previous SEE papers are in the <a href="#papers">papers section</a> for timed practice.</span>
+      <span>Attempt each question with the book closed before reading its answer. All five module walkthroughs are live. The June/July&nbsp;2026 SEE paper is in the <a href="#papers">papers section</a> for timed practice.</span>
     </div>
   </div>
 </section>
 <!-- ============================================================
      PREVIOUS SEE PAPERS — question papers supplied by the author.
      No solutions were provided for these two, so none are claimed.
-     Data: PAPERS in bcs502_data.py
+     Data: PAPERS in bcs515b_data.py
      ============================================================ -->
 <section id="papers" aria-labelledby="papers-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Previous papers</span>
-      <h2 id="papers-title">The last two SEE papers, as released</h2>
-      <p>Both papers follow the pattern printed in the syllabus: <strong>ten questions of 20 marks</strong>, two per module, of which you answer <strong>five</strong> — one from each module — in three hours. Sit one under exam conditions the week before the test.</p>
+      <h2 id="papers-title">The last SEE paper, as released</h2>
+      <p>The paper follows the pattern printed in the syllabus: <strong>ten questions of 20 marks</strong>, two per module, of which you answer <strong>five</strong> — one from each module — in three hours. Sit one under exam conditions the week before the test.</p>
     </div>
 
     <div class="paper-group">
       <div class="paper-group-head">
         <span class="paper-num" aria-hidden="true">QP</span>
         <span class="paper-group-title">
-          <strong>BCS502 — Semester End Examination papers</strong>
+          <strong>BCS515B — Semester End Examination papers</strong>
           <span class="pg-sub">
-            <span class="chip co">CO1–CO4</span>
+            <span class="chip co">CO1–CO5</span>
             <span class="chip">3 hours</span>
-            <span class="chip">50 marks (scaled)</span>
+            <span class="chip">100 marks · 10 × 20, answer 5</span>
           </span>
         </span>
       </div>
       <div class="paper-list">
-          <a class="paper-card" href="https://drive.google.com/file/d/1V_N06aPDVFdiLk8-xgvh_OXLTQ_3k-Qi/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <a class="paper-card" href="https://drive.google.com/file/d/1xxSSJWtZVfZOexBk2tDkAz0w9aqpR6VA/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
             <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg>
             <span class="pc-body">
               <span class="pc-title">SEE question paper — June/July 2026</span>
@@ -1236,44 +1300,12 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
             </span>
             <span class="pc-go">Open paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
           </a>
-          <a class="paper-card" href="https://drive.google.com/file/d/1nDUQDY30ckVZB3S90IXOAQmvEdthUGiB/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-            <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg>
-            <span class="pc-body">
-              <span class="pc-title">SEE question paper — June/July 2025</span>
-              <span class="pc-session">Question paper only · 3 hours · 10 questions of 20 marks</span>
-            </span>
-            <span class="pc-go">Open paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-          </a>
       </div>
     </div>
 
     <div class="note-inline">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>These two are the question papers exactly as supplied — <strong>no worked solutions were provided</strong>, so none are published here. For written answers, use the <a href="#jan2027">January 2027 practice set</a>, which was built from these papers.</span>
-    </div>
-  </div>
-</section>
-<!-- ============================================================
-     LAB COMPONENT — data lives in LAB in bcs502_data.py
-     ============================================================ -->
-<section id="lab" aria-labelledby="lab-title">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">The lab component</span>
-      <h2 id="lab-title">The ten IPCC experiments</h2>
-      <p>Practical marks are 25 of the 50 CIE marks, and the syllabus warns that SEE questions may come from the practical component. Every experiment below is printed in the syllabus, in its order.</p>
-    </div>
-    <div class="panel" style="padding:0;overflow:hidden">
-      <div class="plan-scroll" style="max-height:none">
-        <table class="plan-table lab-table">
-          <thead><tr><th scope="col">#</th><th scope="col">Experiment</th><th scope="col">Type</th></tr></thead>
-          <tbody id="labTable"></tbody>
-        </table>
-      </div>
-    </div>
-    <div class="note-inline" style="margin-top:14px">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>The syllabus asks for simulation experiments in NS2 or NS3 — modify the topology and parameters, read the log files over several rounds, plot the graphs and conclude. Non-simulation programs can be implemented in Java. Installation of the required software must be demonstrated in groups and documented in the report.</span>
+      <span>This is the question paper exactly as supplied — <strong>no worked solutions were provided</strong>, so none are published here. For written answers, use the <a href="#jan2027">January 2027 practice set</a>, which links each question back to this paper.</span>
     </div>
   </div>
 </section>
@@ -1353,14 +1385,14 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
   </div>
 </section>
 <!-- ============================================================
-     COURSE OUTCOMES + LAB COMPONENT — data lives in OUTCOMES and LAB
+     COURSE OUTCOMES + e-RESOURCES — data lives in OUTCOMES and COURSE["tools"]
      ============================================================ -->
 <section id="outcomes" aria-labelledby="outcomes-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Course outcomes</span>
       <h2 id="outcomes-title">What you should be able to do by the end</h2>
-      <p>The four outcomes exactly as the syllabus words them. The syllabus prints them as an unnumbered list and gives no CO-to-module mapping, so none is claimed here.</p>
+      <p>The five outcomes exactly as the syllabus words them. The syllabus prints the COs but gives no CO-to-module mapping, so none is claimed here.</p>
     </div>
     <div class="panel" style="padding:0;overflow:hidden">
       <div class="plan-scroll" style="max-height:none">
@@ -1373,20 +1405,21 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 
     <div class="note-inline" style="margin-top:14px">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>The syllabus prints the COs without numbers and without Bloom levels. The CO1–CO4 labels above only number the list in the order it is printed — they are not official course-outcome codes and no CO-to-module mapping is claimed.</span>
+      <span>The syllabus prints no Bloom levels and no CO-to-module table. The CO1–CO5 labels above are the syllabus' own numbering, kept in printed order; no CO-to-module mapping is claimed.</span>
     </div>
 
     <div class="section-head" style="margin-top:clamp(28px,4vw,44px)">
       <span class="kicker">e-Resources</span>
-      <h2 id="eres-title">The three NPTEL links printed in the syllabus</h2>
-      <p>Quoted exactly as the syllabus lists them, including the truncated third URL.</p>
+      <h2 id="eres-title">The three e-resources printed in the syllabus</h2>
+      <p>Quoted as the syllabus lists them — a free-book list on kdnuggets, Udacity's knowledge-based AI course and the NPTEL Artificial Intelligence course.</p>
     </div>
     <div class="tools-row" id="toolsRow"></div>
   </div>
 </section>
 <!-- ============================================================
      5. EXAM GUIDE / ROUTINE
-     Numbers below are quoted from the supplied syllabus (Annexure-III).
+     Numbers below are quoted from the supplied syllabus (Annexure-II)
+     and the June/July 2026 question paper.
      ============================================================ -->
 <section id="routine" aria-labelledby="routine-title">
   <div class="wrap">
@@ -1399,7 +1432,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="panel" style="margin-bottom:14px">
       <div class="subhead">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-        Question paper and IPCC assessment — quoted from the syllabus
+        Question paper and assessment — quoted from the syllabus
       </div>
       <div class="plan-scroll" style="max-height:none">
         <table class="plan-table">
@@ -1409,14 +1442,19 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
             <tr><td class="d-day">Questions</td><td>10 questions, 20 marks each</td></tr>
             <tr><td class="d-day">Per module</td><td>2 questions, each with up to 3 sub-questions</td></tr>
             <tr><td class="d-day">You answer</td><td>5 full questions — one full question from each module</td></tr>
-            <tr><td class="d-day">Marks reported</td><td>reduced proportionally to 50 (IPCC theory SEE)</td></tr>
-            <tr><td class="d-day">CIE — theory</td><td>25 marks: 15 from two internal tests + 10 from other assessment</td></tr>
-            <tr><td class="d-day">CIE — practical</td><td>25 marks: 15 for conduction and record + 10 for the lab test</td></tr>
-            <tr><td class="d-day">CIE minimum</td><td>40% in each component (10 / 25 theory, 10 / 25 practical)</td></tr>
+            <tr><td class="d-day">Marks printed in the syllabus</td><td>SEE 50 marks (theory)</td></tr>
+            <tr><td class="d-day">Marks printed on the June/July 2026 paper</td><td>100 marks (10 questions × 20)</td></tr>
+            <tr><td class="d-day">CIE — BCS515B</td><td>50 marks: 25 internal assessment test + 25 assignment</td></tr>
+            <tr><td class="d-day">CIE minimum</td><td>40% — 20 / 50</td></tr>
             <tr><td class="d-day">SEE minimum</td><td>35% — 18 / 50</td></tr>
             <tr><td class="d-day">Overall requirement</td><td>40 / 100 on CIE + SEE together</td></tr>
           </tbody>
         </table>
+      </div>
+
+      <div class="flag-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 9v5M12 17h.01"/></svg>
+        <p><strong>One discrepancy to check with your teacher:</strong> the syllabus prints <strong>SEE 50 marks</strong>, but the June/July&nbsp;2026 BCS515B paper supplied here is printed for <strong>100 marks</strong> (10 questions × 20, answer 5 → 100). Both are quoted above exactly as they appear. Whichever applies to your batch, the study advice is unchanged: <strong>five</strong> 20-mark answers, one per module, three hours. Confirm the mark scheme against the current official VTU circular.</p>
       </div>
     </div>
 
@@ -1426,10 +1464,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         The 4-step routine
       </div>
       <ol class="step-list">
-        <li><strong>Watch one module at a time.</strong> Start with the three Module&nbsp;1 lectures, then use that module's January&nbsp;2027 walkthrough as the revision pass before moving on.</li>
-        <li><strong>Draw the figure for every topic.</strong> Protocol layering stack, TCP/IP versus OSI, a CRC worked by hand, the HDLC frame, an IPv4 and an IPv6 header, the TCP header and the three-way handshake — label every field, since the paper asks for labelled diagrams.</li>
-        <li><strong>Answer before you read.</strong> Work through the <a href="#jan2027">expected set</a> with the answer covered, then check it. Attempt a <a href="#papers">previous paper</a> under three hours.</li>
-        <li><strong>Revise where the marks cluster.</strong> Layering and switching, error detection (CRC and checksum), HDLC and MAC, IPv4/IPv6 addressing, DVR/LSR/BGP, TCP flow and congestion control, and the application-layer protocols — one full 20-mark answer per module.</li>
+        <li><strong>Watch one module at a time.</strong> Start with the eight Module&nbsp;1 lectures, then use that module's January&nbsp;2027 walkthrough as the revision pass before moving on.</li>
+        <li><strong>Draw the figure for every topic.</strong> An agent and its environment with the percept/sensor/actuator arrows, a PEAS table filled in for one task, a search tree with the frontier at each step, the Wumpus cave, a truth table, a first-order sentence parsed into terms and predicates, and a planning graph with its levels — label everything, since the paper asks for labelled diagrams and traces.</li>
+        <li><strong>Answer before you read.</strong> Work through the <a href="#jan2027">expected set</a> with the answer covered, then check it. Attempt the <a href="#papers">June/July 2026 paper</a> under three hours.</li>
+        <li><strong>Revise where the marks cluster.</strong> Agents, PEAS and environment properties; blind versus informed search with the complexity table; heuristics and admissibility; propositional logic, truth tables and inference rules; the Wumpus-world knowledge base; FOL syntax, quantifiers, unification and forward versus backward chaining; resolution by refutation; planning as state-space search and planning graphs — one full 20-mark answer per module.</li>
       </ol>
     </div>
 
@@ -1440,10 +1478,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           How to use these materials
         </div>
         <ul class="small" style="padding-left:1.1rem;margin-bottom:0">
-          <li>Open the module in <a href="#series">the lecture list</a> — its syllabus topics and Forouzan chapters are printed there.</li>
-          <li>Keep the syllabus PDF open beside you; the module wording is what the paper is set from.</li>
-          <li>Practise the numericals: CRC-CCITT division, checksum, subnetting from a given prefix, and a distance-vector table after one round.</li>
-          <li>Time yourself on the two previous papers before the SEE, and take the <a href="#lab">lab experiments</a> seriously — the paper may include practical-component questions.</li>
+          <li>Open the module in <a href="#series">the lecture list</a> — its syllabus topics and Russell&nbsp;&amp;&nbsp;Norvig chapters are printed there.</li>
+          <li>Keep the syllabus PDF beside you; the module wording is what the paper is set from. The <a href="https://drive.google.com/file/d/1GhlFaRjxld8CfdOujrkqHnjFLxJCVwND/view?usp=drive_link" target="_blank" rel="noopener noreferrer">textbook PDF</a> is the same chapter numbering.</li>
+          <li>Practise the traces, not just the definitions: run BFS and DFS on one small graph, run greedy and A* on the same graph with the same h(n), and apply one resolution step at a time.</li>
+          <li>Time yourself on the June/July&nbsp;2026 paper before the SEE. This is a theory-only course (3:0:0:0) — there is no lab exam to fall back on.</li>
         </ul>
       </div>
 
@@ -1453,10 +1491,10 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           Marks people leave on the table
         </div>
         <ul class="checklist small">
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Layers described only as a list — the paper wants what each layer does and what it adds to the header.</span></li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>CRC or checksum questions left as prose instead of the actual division and the remainder.</span></li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>TCP drawn without the header fields, or congestion control explained without the window graph.</span></li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>RIP, OSPF and BGP named but not compared — the second half of the marks is in the comparison.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>An agent described in words but PEAS never written out as a table — the paper regularly asks for PEAS for a named task.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Search algorithms compared only by name, with no complexity, completeness or optimality column.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Unification or resolution written as prose instead of subst / MGU steps — the substitution is where the marks are.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Planning graphs drawn without mutex links or level structure — the mutex conditions are usually a sub-question.</span></li>
         </ul>
       </div>
     </div>
@@ -1471,17 +1509,17 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           <thead><tr><th scope="col">When</th><th scope="col">What to do</th></tr></thead>
           <tbody>
             <tr><td class="d-day">7–5 days out</td><td>One module per day: walkthrough at 1.5×, then your one-page summary. Write one 20-mark answer from each module, closed book.</td></tr>
-            <tr><td class="d-day">4–3 days out</td><td>Full paper under three hours — June/July 2026 first, then June/July 2025. Mark yourself against the expected set.</td></tr>
-            <tr><td class="d-day">2 days out</td><td>Only the modules that scored lowest. Redraw every diagram from memory before checking.</td></tr>
-            <tr><td class="d-day">1 day out</td><td>Summaries only. No new topics. Re-read the header formats, the CRC steps and the routing-protocol comparison.</td></tr>
-            <tr><td class="d-day">Exam day</td><td>Skim your summaries, choose your five questions early, and start with the module you know best — usually Transport or Data Link.</td></tr>
+            <tr><td class="d-day">4–3 days out</td><td>Full paper under three hours — the June/July 2026 paper. Mark yourself against the expected set.</td></tr>
+            <tr><td class="d-day">2 days out</td><td>Only the modules that scored lowest. Redraw every diagram and re-run every trace from memory before checking.</td></tr>
+            <tr><td class="d-day">1 day out</td><td>Summaries only. No new topics. Re-read the PEAS table, the search complexity table, the unification rules and the resolution steps.</td></tr>
+            <tr><td class="d-day">Exam day</td><td>Skim your summaries, choose your five questions early, and start with the module you know best — usually Module&nbsp;1 (agents) or Module&nbsp;2 (search).</td></tr>
           </tbody>
         </table>
       </div>
     </div>
 
     <p class="disclaimer">
-      <strong>Disclaimer:</strong> These materials are for educational use and follow the VTU Scheme 2022 BCS502 syllabus (Annexure-III, dated 12-08-2024). The pattern, minimum marks and hours above are quoted from that document — always confirm against the current official VTU circulars and your instructor's guidance. The January 2027 question set is independent practice material, not an official paper.
+      <strong>Disclaimer:</strong> These materials are for educational use and follow the VTU Scheme 2022 BCS515B syllabus (Annexure-II, dated 12-08-2024). The pattern, minimum marks and hours above are quoted from that document — always confirm against the current official VTU circulars and your instructor's guidance. The January 2027 question set is independent practice material, not an official paper.
     </p>
   </div>
 </section>
@@ -1500,8 +1538,8 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         <div>
           <span class="kicker" style="font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-strong);display:block;margin-bottom:.35rem">Your teacher</span>
           <h3 id="instructor-title" style="font-family:var(--serif);font-size:1.35rem;color:var(--ink);margin-bottom:.15rem">Dr. Lokesh M R</h3>
-          <p class="role">Teaching Computer Networks · <span class="ph">[Add institution]</span></p>
-          <p>Academician and researcher. This page exists so that no VTU student has to skip a module because the class moved too fast — the BCS502 syllabus is worked through module by module, packet by packet, with the practice set, the lab list and the previous papers beside it, for free.</p>
+          <p class="role">Teaching Artificial Intelligence · <span class="ph">[Add institution]</span></p>
+          <p>Academician and researcher. This page exists so that no VTU student has to skip a module because the class moved too fast — the BCS515B syllabus is worked through module by module, with the practice set and the previous paper beside it, for free.</p>
           <div class="link-row">
             <a class="link-pill" href="https://www.youtube.com/@Dr.LokeshMR" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
@@ -1512,114 +1550,6 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<!-- ============================================================
-     7. RESOURCES & COMMUNITY
-     ============================================================ -->
-<section id="resources" aria-labelledby="resources-title">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">Resources</span>
-      <h2 id="resources-title">Everything else, in one place</h2>
-      <p>Follow for new lectures, ask doubts in the comments, and keep the syllabus, the textbook and the practice set handy.</p>
-    </div>
-
-    <div class="grid grid-3">
-        <a class="res-card" href="https://drive.google.com/file/d/13UzAn_w8Nm5Zh_9A9Nz0XQ2dSQEif2BR/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">BCS502 syllabus</span>
-            <span class="rc-meta">Annexure-III — modules, chapters, COs, lab and assessment</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://drive.google.com/file/d/1lnGknZTb-xhQlx1KCpfoo4Y3PM7QdKhV/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">January 2027 Q&amp;A</span>
-            <span class="rc-meta">36 expected questions with written answers</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://drive.google.com/file/d/1B1pixzRDgidqr-4wmdWqecUKLq5Hi-oT/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">Textbook (PDF)</span>
-            <span class="rc-meta">Forouzan — Data Communications and Networking, 5th edition</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://drive.google.com/file/d/1V_N06aPDVFdiLk8-xgvh_OXLTQ_3k-Qi/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">SEE paper — June/July 2026</span>
-            <span class="rc-meta">Question paper only, as supplied</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://drive.google.com/file/d/1nDUQDY30ckVZB3S90IXOAQmvEdthUGiB/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">SEE paper — June/July 2025</span>
-            <span class="rc-meta">Question paper only, as supplied</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://www.youtube.com/@Dr.LokeshMR" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">YouTube</span>
-            <span class="rc-meta">@Dr.LokeshMR — new lectures and walkthroughs</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://www.instagram.com/lokeshmrmysore/" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">Instagram</span>
-            <span class="rc-meta">lokeshmrmysore — lecture clips and updates</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://web.telegram.org/a/#-1003930242341" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">Telegram</span>
-            <span class="rc-meta">Questions, notes and solved papers</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://wa.me/qr/0029VbE13OS7dmeY7Rsgf12o" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">WhatsApp</span>
-            <span class="rc-meta">Ask a doubt directly</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://www.linkedin.com/in/lokesh-m-r-b6880b169/" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">LinkedIn</span>
-            <span class="rc-meta">lokesh-m-r — professional updates</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="res-card" href="https://github.com/lokeshmr23" target="_blank" rel="noopener noreferrer">
-          <span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg></span>
-          <span class="rc-body">
-            <span class="rc-name">GitHub</span>
-            <span class="rc-meta">lokeshmr23 — the site source</span>
-          </span>
-          <span class="rc-go">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-    </div>
-
-    <div class="note-inline" style="margin-top:16px">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
-      <span>Every link on this page points at the author's own channel, Drive or profile — nothing is re-hosted, and there is nothing to sign up for.</span>
     </div>
   </div>
 </section>
@@ -1635,35 +1565,35 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="faq">
       <details class="faq-item">
         <summary>Is this really free?</summary>
-        <div class="faq-body">Yes. The lectures are public YouTube videos, and the expected-questions set, the syllabus, the textbook and both papers open straight from Google Drive. No registration, no payment, nothing to unlock.</div>
+        <div class="faq-body">Yes. The lectures are public YouTube videos, and the expected-questions set, the syllabus, the textbook and the previous paper open straight from Google Drive. No registration, no payment, nothing to unlock.</div>
       </details>
       <details class="faq-item">
-        <summary>Does this follow the VTU BCS502 syllabus?</summary>
-        <div class="faq-body">Yes — the same five modules as Annexure-III of the Scheme 2022 syllabus. The syllabus prints only the 40-hour total (plus 8–10 lab slots), so the equal 8-hour split used by the planner is an assumption and the page says so. Each module in the lecture list prints its own syllabus topics and its Forouzan chapters.</div>
+        <summary>Does this follow the VTU BCS515B syllabus?</summary>
+        <div class="faq-body">Yes — the same five modules, topics and Russell&nbsp;&amp;&nbsp;Norvig chapter numbers as Annexure-II of the Scheme 2022 syllabus. The syllabus prints only the 40-hour total, so the equal 8-hour split used by the planner is an assumption and the page says so. Each module in the lecture list prints its own syllabus topics and textbook chapters.</div>
       </details>
       <details class="faq-item">
         <summary>Where are the lectures for Modules 2 to 5?</summary>
-        <div class="faq-body">Module&nbsp;1 is published lecture by lecture (three lectures). Modules&nbsp;2–4 have their January&nbsp;2027 exam-preparation walkthrough linked inside the module card, and Module&nbsp;5 is covered by the practice set until its walkthrough is published. New lectures appear in the same place as they are recorded.</div>
+        <div class="faq-body">Module&nbsp;1 is published lecture by lecture (eight lectures). Modules&nbsp;2–5 currently open with their January&nbsp;2027 exam-preparation walkthrough, linked inside the module card. New lectures appear in the same place as they are recorded.</div>
       </details>
       <details class="faq-item">
-        <summary>Is there a walkthrough for Module 5?</summary>
-        <div class="faq-body">Not yet — the January&nbsp;2027 videos for Modules&nbsp;1–4 are public, and the Module&nbsp;5 slot on this page says plainly that it is not published. Module&nbsp;5 questions Q31–Q36 are still in the practice set, which is the material to use meanwhile.</div>
+        <summary>Is there a walkthrough for every module?</summary>
+        <div class="faq-body">Yes — all five January&nbsp;2027 walkthroughs are public: Module&nbsp;1 (intelligent agents and PEAS), Module&nbsp;2 (BFS, DFS and the eight queens), Module&nbsp;3 (greedy search, A* and the Wumpus world), Module&nbsp;4 (first-order logic, quantifiers and unification) and Module&nbsp;5 (backward chaining, resolution and planning).</div>
       </details>
       <details class="faq-item">
-        <summary>Do the previous papers come with solutions?</summary>
-        <div class="faq-body">No. The June/July&nbsp;2026 and June/July&nbsp;2025 papers are published exactly as supplied, without worked solutions. The written-answer practice lives in the <a href="#jan2027">January&nbsp;2027 set</a>, which was prepared from those papers.</div>
+        <summary>Does the previous paper come with solutions?</summary>
+        <div class="faq-body">No. The June/July&nbsp;2026 paper is published exactly as supplied, without worked solutions. The written-answer practice lives in the <a href="#jan2027">January&nbsp;2027 set</a>, which was prepared from that paper.</div>
       </details>
       <details class="faq-item">
         <summary>Is the January 2027 question set an official paper?</summary>
-        <div class="faq-body">No. It is independent practice material: 36 questions with written answers, module-wise (Q1–Q7, Q8–Q16, Q17–Q24, Q25–Q30, Q31–Q36). It is not an official VTU paper and does not predict the paper — prepare the whole syllabus.</div>
+        <div class="faq-body">No. It is independent practice material: 36 questions with written answers, module-wise (Q1–Q7, Q8–Q14, Q15–Q22, Q23–Q29, Q30–Q36). It is not an official VTU paper and it does not predict the paper — prepare the whole syllabus.</div>
       </details>
       <details class="faq-item">
         <summary>What is the SEE and CIE pattern?</summary>
-        <div class="faq-body">Per the syllabus: the SEE is three hours, ten questions of 20 marks, two per module; you answer five full questions, one from each module, and the marks are reduced proportionally to 50. BCS502 is an IPCC, so CIE is 50 marks — 25 for theory (15 from two internal tests plus 10 from other assessment) and 25 for the practical component. Minimums: 40% in each CIE component, 35% (18/50) in the SEE, and 40/100 on CIE + SEE together. Always confirm with the current official VTU circulars.</div>
+        <div class="faq-body">Per the syllabus: the SEE is three hours, 50 marks (theory), with ten questions of 20 marks — two per module — of which you answer five full questions, one from each module. CIE is 50 marks: 25 for the internal assessment test and 25 for the assignment. Minimums: 40% (20/50) in the CIE, 35% (18/50) in the SEE, and 40/100 over both together. Note that the June/July&nbsp;2026 paper itself is printed for 100 marks — see the <a href="#routine">exam guide</a> for that discrepancy. Always confirm with the current official VTU circulars.</div>
       </details>
       <details class="faq-item">
-        <summary>What about the lab?</summary>
-        <div class="faq-body">The syllabus lists ten experiments — three NS2/NS3 simulations and seven programs (CRC-CCITT, sliding window, Bellman-Ford, TCP and datagram sockets, RSA, leaky bucket). They are all listed under <a href="#lab">Lab</a>, and the syllabus notes that SEE questions may come from the practical component.</div>
+        <summary>Is there a lab component?</summary>
+        <div class="faq-body">No. BCS515B is a theory-only course — 3:0:0:0, 40 hours of lecture, no practical. The syllabus carries no lab list, so this page has no lab section. The only practical-style work printed in the syllabus is the assignment activity, building a simple rule-based OpenAI chatbot, which carries 25 marks.</div>
       </details>
     </div>
   </div>
@@ -1676,7 +1606,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
     <div class="cta-band">
       <div>
         <h2 id="start-title">Module 1, Lecture 1 is waiting</h2>
-        <p>Three lectures, four module walkthroughs, 36 expected questions with answers, both recent papers and the ten lab experiments — all in one place, all free.</p>
+        <p>Eight lectures, five module walkthroughs, 36 expected questions with answers and the June/July 2026 paper — all in one place, all free.</p>
       </div>
       <div class="btn-row">
         <a class="btn btn-yt btn-lg" href="#series">
@@ -1697,7 +1627,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h3>BCS502 · Computer Networks</h3>
+        <h3>BCS515B · Artificial Intelligence</h3>
         <p>Free module-wise study page for VTU Semester V, Scheme 2022. Taught by Dr.&nbsp;Lokesh&nbsp;M&nbsp;R — academician and researcher, <span class="ph">[Add institution]</span>.</p>
       </div>
       <div>
@@ -1705,12 +1635,12 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
         <ul>
           <li><a href="#series">Lectures &amp; course facts</a></li>
           <li><a href="#jan2027">January 2027 expected questions</a></li>
-          <li><a href="#papers">Previous SEE papers</a></li>
-          <li><a href="#lab">Lab — the ten IPCC experiments</a></li>
+          <li><a href="#papers">Previous SEE paper</a></li>
           <li><a href="#outcomes">Course outcomes</a></li>
           <li><a href="#plan">Study time planner</a></li>
           <li><a href="#routine">Exam preparation guide</a></li>
-          <li><a href="https://drive.google.com/file/d/13UzAn_w8Nm5Zh_9A9Nz0XQ2dSQEif2BR/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Syllabus (PDF)</a></li>
+          <li><a href="https://drive.google.com/file/d/1TJDowQFPHpPy8Z7H0EhUwyLkXvqvu0mB/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Syllabus (PDF)</a></li>
+          <li><a href="https://drive.google.com/file/d/1GhlFaRjxld8CfdOujrkqHnjFLxJCVwND/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Textbook (PDF)</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
@@ -1726,7 +1656,7 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span id="year">2026</span> Dr. Lokesh M R · BCS502 study page</span>
+      <span>&copy; <span id="year">2026</span> Dr. Lokesh M R · BCS515B study page</span>
       <!-- EDIT: change this date whenever you update the page -->
       <span>Last updated: <time datetime="2026-11-10">10 November 2026</time></span>
       <a class="to-top" href="#hero">Back to top
@@ -1746,10 +1676,9 @@ html[data-theme="dark"] .res-pill{background:#0c1e2b}
 </div>
 
 <script>
-const COURSE = {"name": "Computer Networks", "short": "Computer Networks", "code": "BCS502", "semester": "V", "scheme": "2022", "credits": "04", "ltps": "3:0:2:0", "hours": 40, "pedagogy": "40 hours of theory + 8–10 lab slots (3 hours lecture + 2 hours practical per week)", "cie": "50 marks (IPCC: 25 theory + 25 practical)", "see": "50 marks · 3 hours · theory (practical has CIE only)", "total": "100 marks", "exam_nature": "Theory / practical (IPCC)", "textbook": "Behrouz A. Forouzan, Data Communications and Networking, 5th Edition, Tata McGraw-Hill, 2013", "references": ["Larry L. Peterson & Bruce S. Davie — Computer Networks: A Systems Approach, 4th Edition, Elsevier, 2019", "Nader F. Mir — Computer and Communication Networks, 2nd Edition, Pearson Education, 2015", "William Stallings — Data and Computer Communication, 10th Edition, Pearson Education, 2014"], "tools": [["NPTEL — Computer Networks (IIT) L01", "digimat.in/nptel/courses/video/106105183/L01.html — the first e-resource printed in the syllabus.", "https://www.digimat.in/nptel/courses/video/106105183/L01.html"], ["NPTEL — Computer Networks, lecture 25", "digimat.in/nptel/courses/video/106105081/L25.html — the second e-resource printed in the syllabus.", "http://www.digimat.in/nptel/courses/video/106105081/L25.html"], ["NPTEL course page", "nptel.ac.in/courses/10610… — the third e-resource, printed in the syllabus in this truncated form.", "https://nptel.ac.in/courses/10610"]]};
-const OUTCOMES = [["CO1", "Explain the fundamentals of computer networks."], ["CO2", "Apply the concepts of computer networks to demonstrate the working of various layers and protocols in communication network."], ["CO3", "Analyze the principles of protocol layering in modern communication systems."], ["CO4", "Demonstrate various routing protocols and their services using tools such as Cisco Packet Tracer."]];
-const LAB = [["Implement three nodes point-to-point network with duplex links between them. Set the queue size, vary the bandwidth, and find the number of packets dropped.", "simulation"], ["Implement transmission of ping messages / trace route over a network topology consisting of 6 nodes and find the number of packets dropped due to congestion.", "simulation"], ["Implement an Ethernet LAN using n nodes and set multiple traffic nodes and plot congestion window for different source / destination.", "simulation"], ["Develop a program for error detecting code using CRC-CCITT (16-bits).", "program"], ["Develop a program to implement a sliding window protocol in the data link layer.", "program"], ["Develop a program to find the shortest path between vertices using the Bellman-Ford and path vector routing algorithm.", "program"], ["Using TCP/IP sockets, write a client-server program to make the client send the file name and to make the server send back the contents of the requested file if present.", "program"], ["Develop a program on a datagram socket for client/server to display the messages on the client side, typed at the server side.", "program"], ["Develop a program for a simple RSA algorithm to encrypt and decrypt the data.", "program"], ["Develop a program for congestion control using a leaky bucket algorithm.", "program"]];
-const MODULES = [{"id": 1, "title": "Introduction, Layers, Media and Switching", "hours": 8, "co": "CO1", "notes": "", "slides": "", "qbank": "", "topics": "Introduction: data communications, networks, network types. Network models: protocol layering, the TCP/IP protocol suite, the OSI model. Introduction to the physical layer: transmission media, guided media, unguided media — wireless. Switching: packet switching and its types.", "book": "Forouzan ch. 1.1–1.3, 2.1–2.3, 7.1–7.3, 8.3", "walkthrough": "https://youtu.be/34P61DbGQvI", "lectures": [{"code": "M1-L1", "topic": "Data Communications and Network Types", "url": "https://youtu.be/PCZHhUs2jZs"}, {"code": "M1-L2", "topic": "Switching and Internet Overview", "url": "https://youtu.be/BNXQbAF4HWM"}, {"code": "M1-L3", "topic": "Protocol Layering", "url": "https://youtu.be/r5onylJ3XFk"}]}, {"id": 2, "title": "Data Link, Error Control and Medium Access", "hours": 8, "co": "CO2", "notes": "", "slides": "", "qbank": "", "topics": "Data link layer — error detection and correction: introduction, block coding, cyclic codes. Data link control — DLC services: framing, flow control, error control, connectionless and connection-oriented service, data link layer protocols, High-level Data Link Control (HDLC). Media access control: random access, controlled access. Checksum and Point-to-Point Protocol (PPP).", "book": "Forouzan ch. 10.1–10.4, 11.1–11.4, 12.1–12.2", "walkthrough": "https://youtu.be/sGqL_pV-iKc", "lectures": []}, {"id": 3, "title": "Network Layer and Routing", "hours": 8, "co": "CO3", "notes": "", "slides": "", "qbank": "", "topics": "Network layer services, packet switching, IPv4 address, IPv4 datagram, IPv6 datagram. Introduction to routing algorithms. Unicast routing protocols: distance-vector routing (DVR), link-state routing (LSR), path-vector routing (PVR); unicast routing protocols RIP, OSPF and BGP. Multicast routing — MOSPF.", "book": "Forouzan ch. 18.1, 18.2, 18.4, 20.1–20.3, 21.3.2, 22.2", "walkthrough": "https://youtu.be/AY61Zkb_MGw", "lectures": []}, {"id": 4, "title": "Transport Layer", "hours": 8, "co": "CO3", "notes": "", "slides": "", "qbank": "", "topics": "Introduction to the transport layer. Transport-layer protocols: introduction, User Datagram Protocol (UDP), Transmission Control Protocol (TCP) — services, features, segments, TCP connections, flow control, error control, congestion control.", "book": "Forouzan ch. 23.1–23.2, 24.1–24.3.4, 24.3.6–24.3.9", "walkthrough": "https://youtu.be/XHanbWJRK70", "lectures": []}, {"id": 5, "title": "Application Layer", "hours": 8, "co": "CO4", "notes": "", "slides": "", "qbank": "", "topics": "Introduction to the application layer. Client-server programming. Standard client-server protocols: World Wide Web and HTTP, FTP, electronic mail, Domain Name System (DNS), TELNET, Secure Shell (SSH).", "book": "Forouzan ch. 25.1–25.2, 26.1–26.6", "walkthrough": "", "lectures": []}];
+const COURSE = {"name": "Artificial Intelligence", "short": "Artificial Intelligence", "code": "BCS515B", "semester": "V", "scheme": "2022", "credits": "03", "ltps": "3:0:0:0", "hours": 40, "pedagogy": "40 hours of pedagogy (3 hours of lecture per week, no practical)", "cie": "50 marks (25 internal assessment test + 25 assignment)", "see": "50 marks · 3 hours · theory", "total": "100 marks", "exam_nature": "Theory (SEE)", "textbook": "Stuart J. Russell and Peter Norvig, Artificial Intelligence, 3rd Edition, Pearson, 2015", "references": ["Elaine Rich & Kevin Knight — Artificial Intelligence, 3rd Edition, Tata McGraw-Hill, 2013", "George F. Luger — Artificial Intelligence: Structures and Strategies for Complex Problem Solving, 5th Edition, Pearson Education, 2011", "Nils J. Nilsson — Principles of Artificial Intelligence, Elsevier, 1980", "Saroj Kaushik — Artificial Intelligence, Cengage Learning, 2014"], "tools": [["kdnuggets — 10 free AI books", "kdnuggets.com/2019/11/10-free-must-read-books-ai.html — the first e-resource printed in the syllabus.", "https://www.kdnuggets.com/2019/11/10-free-must-read-books-ai.html"], ["Udacity — Knowledge-Based AI", "udacity.com/course/knowledge-based-ai-cognitive-systems--ud409 — the second e-resource printed in the syllabus.", "https://www.udacity.com/course/knowledge-based-ai-cognitive-systems--ud409"], ["NPTEL — Artificial Intelligence", "nptel.ac.in/courses/106/105/106105077 (printed in the syllabus) — the working URL is nptel.ac.in/courses/106105077.", "https://nptel.ac.in/courses/106105077"]]};
+const OUTCOMES = [["CO1", "Explain the architecture and components of intelligent agents, including their interaction with the AI environment."], ["CO2", "Apply problem-solving agents and various search strategies to solve a given problem."], ["CO3", "Illustrate logical reasoning and knowledge representation using propositional and first-order logic."], ["CO4", "Demonstrate proficiency in representing knowledge and solving problems using first-order logic."], ["CO5", "Describe classical planning in the context of artificial intelligence, including its goals, constraints, and applications in problem-solving."]];
+const MODULES = [{"id": 1, "title": "AI and Intelligent Agents", "hours": 8, "co": "", "notes": "", "slides": "", "qbank": "", "topics": "Introduction: what is AI, the state of the art. Intelligent agents: agents and environments, the concept of rationality, the nature of the environment, the structure of agents.", "book": "Russell & Norvig ch. 1.1, 1.4 · 2.1–2.4", "walkthrough": "https://youtu.be/wfSf_73pGdg", "lectures": [{"code": "M1-L1", "topic": "What is AI?", "url": "https://youtu.be/a8jNHiQgjVI"}, {"code": "M1-L2", "topic": "The State of the Art in AI", "url": "https://youtu.be/hxLnlaamRRY"}, {"code": "M1-L3", "topic": "Agents and Environments", "url": "https://youtu.be/PVkJXvDQVL8"}, {"code": "M1-L4", "topic": "The Concept of Rationality", "url": "https://youtu.be/8xF0qLlcTIk"}, {"code": "M1-L5", "topic": "Task Environments and PEAS", "url": "https://youtu.be/NPEbHW2wRhE"}, {"code": "M1-L6", "topic": "Properties of Task Environments", "url": "https://youtu.be/yACyK7WKyaI"}, {"code": "M1-L7", "topic": "The Structure of Agents — Simple and Model-Based Reflex Agents", "url": "https://youtu.be/cnziq3ega6Q"}, {"code": "M1-L8", "topic": "Goal, Utility and Learning Agents", "url": "https://youtu.be/oBVXWeUg_aY"}]}, {"id": 2, "title": "Problem-Solving and Uninformed Search", "hours": 8, "co": "", "notes": "", "slides": "", "qbank": "", "topics": "Problem-solving: problem-solving agents, example problems, searching for solutions, uninformed search strategies.", "book": "Russell & Norvig ch. 3.1–3.4", "walkthrough": "https://youtu.be/wWDtVmmnjMs", "lectures": []}, {"id": 3, "title": "Informed Search and Propositional Logic", "hours": 8, "co": "", "notes": "", "slides": "", "qbank": "", "topics": "Problem-solving: informed search strategies, heuristic functions. Logical agents: knowledge-based agents, the Wumpus world, logic, propositional logic, reasoning patterns in propositional logic.", "book": "Russell & Norvig ch. 3.5, 7.6 · 7.1–7.4", "walkthrough": "https://youtu.be/xpZxlA-cW_Q", "lectures": []}, {"id": 4, "title": "First-Order Logic and Forward Chaining", "hours": 8, "co": "", "notes": "", "slides": "", "qbank": "", "topics": "First-order logic: representation revisited, syntax and semantics of first-order logic, using first-order logic, knowledge engineering in first-order logic. Inference in first-order logic: propositional versus first-order inference, unification, forward chaining.", "book": "Russell & Norvig ch. 8.1–8.4 · 9.1–9.3", "walkthrough": "https://youtu.be/iamDGxA3WLg", "lectures": []}, {"id": 5, "title": "Backward Chaining, Resolution and Planning", "hours": 8, "co": "", "notes": "", "slides": "", "qbank": "", "topics": "Inference in first-order logic: backward chaining, resolution. Classical planning: definition of classical planning, algorithms for planning as state-space search, planning graphs.", "book": "Russell & Norvig ch. 9.4–9.5 · 10.1–10.3", "walkthrough": "https://youtu.be/GF601ol7yhs", "lectures": []}];
 const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoMinutesPerLecture": null};
 
 /* ============================================================================
@@ -1889,13 +1818,13 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
   function renderModules() {
     accordion.innerHTML = MODULES.map(function (m, i) {
       return '<div class="acc-item" data-module="' + m.id + '"' + (i === 0 ? " open" : "") + '>' +
-        '<button class="acc-head" type="button" aria-expanded="' + (i === 0) + '" aria-controls="panel-' + m.id + '">' +
+        '<button class="acc-head" type="button" data-mod-search="' + escapeHtml(((m.title || "") + " " + (m.topics || "") + " " + (m.book || "") + " module " + m.id).toLowerCase()) + '" aria-expanded="' + (i === 0) + '" aria-controls="panel-' + m.id + '">' +
           '<span class="acc-num" aria-hidden="true">M' + m.id + '</span>' +
           '<span class="acc-title">' +
             '<strong>Module ' + m.id + ' — ' + escapeHtml(m.title) + '</strong>' +
             '<span class="acc-sub">' +
               '<span class="chip">' + m.hours + ' hours</span>' +
-              '<span class="chip co">' + escapeHtml(m.co) + '</span>' +
+              (m.co ? '<span class="chip co">' + escapeHtml(m.co) + '</span>' : '') +
               '<span class="chip">' + (m.lectures.length
                 ? m.lectures.length + (m.lectures.length === 1 ? ' lecture' : ' lectures')
                 : 'lectures coming soon') + '</span>' +
@@ -1960,11 +1889,14 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
     let visible = 0;
     $$(".acc-item", accordion).forEach(function (item) {
       let shown = 0;
+      const head = $(".acc-head", item);
+      const modHit = !q || (head && head.getAttribute("data-mod-search") || "").indexOf(q) !== -1;
       $$(".lec-card", item).forEach(function (card) {
         const hit = !q || card.getAttribute("data-search").indexOf(q) !== -1;
         card.hidden = !hit;
         if (hit) shown++;
       });
+      if (modHit && q) { shown = Math.max(shown, 1); }
       visible += shown;
       item.hidden = shown === 0;
       if (q && shown > 0) {
@@ -2013,8 +1945,8 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
       const iframe = document.createElement("iframe");
       iframe.src = "https://www.youtube-nocookie.com/embed/" + vid + "?autoplay=1&rel=0";
       iframe.title = (frame.closest("section") || document).id === "hero"
-        ? "Lecture video — BCS502"
-        : "Exam preparation walkthrough — BCS502";
+        ? "Lecture video — BCS515B"
+        : "Exam preparation walkthrough — BCS515B";
       iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
       iframe.setAttribute("allowfullscreen", "");
       iframe.setAttribute("loading", "lazy");
@@ -2023,6 +1955,37 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
       frame.appendChild(iframe);
     });
   });
+
+  /* --------------------- January 2027: switch between the five players
+     Every walkthrough has its own poster facade (one .player-frame each), so
+     the lazy-player code above already makes all five playable in-page. These
+     buttons just choose which facade is on screen. */
+  const j27List = $("#j27Playlist");
+  if (j27List) {
+    const j27Frames = $$(".player-frame", $(".j27-stack"));
+    const j27Cap = $("#j27Cap");
+    const j27Yt = $("#j27Yt");
+    $$(".j27-pl", j27List).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const mod = btn.getAttribute("data-mod");
+        if (!mod) return;
+        j27Frames.forEach(function (f) {
+          f.hidden = f.getAttribute("data-mod") !== mod;
+        });
+        $$(".j27-pl", j27List).forEach(function (b) {
+          const on = b === btn;
+          b.setAttribute("aria-pressed", String(on));
+          const em = b.querySelector("em");
+          if (em) em.textContent = on ? "Playing" : "Play";
+        });
+        const title = btn.getAttribute("data-title") || "";
+        if (j27Cap) j27Cap.textContent = "Exam preparation · Module " + mod.slice(1) + " walkthrough";
+        if (j27Yt) j27Yt.setAttribute("href", "https://youtu.be/" + btn.getAttribute("data-video-id"));
+        const now = $("#j27Now");
+        if (now) now.textContent = "Module " + mod.slice(1) + " — " + title;
+      });
+    });
+  }
 
   /* -------------------------- hero module chips: open the chosen module */
   $$("[data-open-module]").forEach(function (chip) {
@@ -2240,8 +2203,12 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
   function resourcePills(m) {
     var out = [];
     var iconDoc = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 13h8M8 17h5"/></svg>';
+    var iconPlay = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
     var iconSlides = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg>';
 
+    if (m.walkthrough && m.lectures.length) {
+      out.push('<a class="res-pill" href="' + escapeHtml(m.walkthrough) + '" target="_blank" rel="noopener noreferrer">' + iconPlay + 'Jan 2027 walkthrough</a>');
+    }
     if (m.notes) {
       out.push('<a class="res-pill" href="' + escapeHtml(m.notes) + '" target="_blank" rel="noopener noreferrer">' + iconDoc + 'Module notes</a>');
     }
@@ -2261,7 +2228,7 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
       "</tr>";
     }).join("");
   }
-  /* -------- IPCC lab experiments (BCS502) -------- */
+  /* -------- IPCC lab experiments (BCS515B) -------- */
   var labTable = $("#labTable");
   if (labTable && typeof LAB !== "undefined") {
     labTable.innerHTML = LAB.map(function (e, i) {
@@ -2287,7 +2254,7 @@ const PLANNER = {"multiplier": 3, "perModuleBaseHours": [8, 8, 8, 8, 8], "videoM
   /* --------------------------------- question bank / notes / slides lists */
   var DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M12 11v6"/><path d="m9 14 3 3 3-3"/></svg>';
 
-  /* BCS502 does not index notes / slides / per-module banks, so the three
+  /* BCS515B does not index notes / slides / per-module banks, so the three
      render helpers for those lists are not used here. The papers section is
      static HTML written by build_bcs502.py. */
 
